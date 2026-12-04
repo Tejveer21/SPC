@@ -1,0 +1,33 @@
+/*
+Question 36: Symmetric Palindromic Number Pyramid
+Write a C program to print a symmetric palindromic number pyramid for n rows.
+Example for n = 4:
+      1
+    1 2 1
+  1 2 3 2 1
+1 2 3 4 3 2 1
+*/
+
+#include <stdio.h>
+
+int main() {
+    int n, i, j, space;
+
+    printf("Enter number of rows: ");
+    scanf("%d", &n);
+
+    for (i = 1; i <= n; i++) {
+        for (space = 1; space <= n - i; space++) {
+            printf("  ");
+        }
+        for (j = 1; j <= i; j++) {
+            printf("%d ", j);
+        }
+        for (j = i - 1; j >= 1; j--) {
+            printf("%d ", j);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
