@@ -1,0 +1,5 @@
+Enter Roll No, Name, and Marks for Student 1: Enter Roll No, Name, and Marks for Student 2: Enter Roll No, Name, and Marks for Student 3: 
+--- Student Records ---
+Roll: 1 | Name: Anya | Marks: 91.50
+Roll: 2 | Name: Ravi | Marks: 84.00
+Roll: 3 | Name: Mira | Marks: 88.00

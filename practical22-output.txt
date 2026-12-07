@@ -1,0 +1,5 @@
+Auto variable = 10
+Register variable = 20
+Extern variable = 50
+Static variable count = 1
+Static variable count = 2

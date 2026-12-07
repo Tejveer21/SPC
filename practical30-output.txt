@@ -1,0 +1,7 @@
+Enter ID and Name for Employee 1: Enter 3 months salary: Enter ID and Name for Employee 2: Enter 3 months salary: Enter ID and Name for Employee 3: Enter 3 months salary: Enter ID and Name for Employee 4: Enter 3 months salary: Enter ID and Name for Employee 5: Enter 3 months salary: 
+--- Employee Details ---
+ID: 101 | Name: Anya | Salaries: 50000.00 51000.00 52000.00 
+ID: 102 | Name: Ravi | Salaries: 45000.00 46000.00 47000.00 
+ID: 103 | Name: Mira | Salaries: 60000.00 61000.00 62000.00 
+ID: 104 | Name: Neel | Salaries: 40000.00 41000.00 42000.00 
+ID: 105 | Name: Tara | Salaries: 55000.00 56000.00 57000.00 

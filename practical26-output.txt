@@ -1,0 +1,5 @@
+Enter rows and columns: Enter matrix elements:
+Transpose of the matrix:
+1 4 
+2 5 
+3 6 

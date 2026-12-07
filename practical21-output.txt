@@ -1,0 +1,4 @@
+Factorial of 5 = 120
+5 is a Prime number.
+Before swap: a = 10, b = 20
+After swap: a = 20, b = 10

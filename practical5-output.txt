@@ -1,0 +1,5 @@
+Global Variable: 100
+Student Age: 19
+Total Marks: 88.5 / 100
+Grade: A
+Inside block localVar: 50

@@ -1,0 +1,2 @@
+Enter marks (0-100): Grade: B
+Remark: Very Good

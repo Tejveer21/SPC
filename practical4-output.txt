@@ -1,0 +1,7 @@
+Enter name: Enter age: Enter marks in three subjects: 
+--- Student Details ---
+Name    : Asha
+Age     : 20
+Subject1: 91.50
+Subject2: 84.00
+Subject3: 88.00

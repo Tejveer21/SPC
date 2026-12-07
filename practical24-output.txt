@@ -1,0 +1,1 @@
+Enter number of elements: Enter 8 integers: Duplicate elements: 2 4 4 

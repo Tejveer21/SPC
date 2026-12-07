@@ -1,0 +1,1 @@
+Enter 1st distance (feet inch): Enter 2nd distance (feet inch): Total Distance = 9 feet 6.00 inches

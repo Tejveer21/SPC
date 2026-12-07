@@ -1,0 +1,5 @@
+Enter marks of 5 students: Total = 400, Average = 80.00, Highest = 91, Lowest = 64
+
+Matrix Addition Result:
+6 8 
+10 12 

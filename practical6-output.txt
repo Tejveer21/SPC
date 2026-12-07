@@ -1,0 +1,11 @@
+Size of int: 4 bytes
+Size of short int: 2 bytes
+Size of long int: 4 bytes
+Size of unsigned int: 4 bytes
+Size of float: 4 bytes
+Size of double: 8 bytes
+Size of char: 1 bytes
+
+Arithmetic Operations:
+a + b = 25
+a * e = 250.00
